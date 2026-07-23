@@ -1,3 +1,5 @@
+Run Website:= https://weatheralokfs.netlify.app/
+
 A **Weather Website** is a web application that provides users with real-time weather information for any city or location. It collects weather data from a weather API, processes the information, and displays it in a simple and user-friendly interface. Users can search for a city to view the current temperature, weather condition, humidity, wind speed, atmospheric pressure, and other important details. Many weather websites also provide forecasts for upcoming days, helping users plan their daily activities.
 
 This project is developed using **HTML, CSS, and JavaScript**. HTML is used to create the structure of the webpage, CSS is responsible for designing an attractive and responsive user interface, and JavaScript handles user interactions, API requests, and dynamic updates. The application fetches weather information from an external API such as **OpenWeatherMap** and displays the results instantly without reloading the page.
